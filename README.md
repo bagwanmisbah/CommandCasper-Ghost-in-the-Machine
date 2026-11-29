@@ -117,7 +117,7 @@ python test_context.py
 
 They also run automatically on every push through GitHub Actions (see the badge or the Actions tab).
 
-## Privacy, honestly
+## Privacy
 
 With the AI switched on, the model is **hosted**, so the **text of the command you check** leaves your computer. Only that text, the verdict with its reasons, and counts or sizes (like "7 files, 18.6 KB") are sent. **Never file contents.** Still, a command can contain a secret, and Google says free-tier prompts may be used to improve its products. **Don't check commands that contain passwords or keys while the AI is on.** Leave out the `.env` lines and Casperr works fully offline with templates. Because it uses an open-weight model, running one yourself on a bigger machine is possible, but I haven't done that.
 
@@ -132,15 +132,12 @@ With the AI switched on, the model is **hosted**, so the **text of the command y
 ## Challenge notes
 
 - Built solo, as a new project, during the challenge window (Oct 26 to Oct 31, 2026).
-- Commits after the Oct 31 deadline: [NONE, or list them here].
 - Built with help from AI assistants (Claude and GitHub Copilot). The design, art, rules and testing are mine.
 
 ## Credits
 
 - Ghost artwork: original pixel art by Misbah Bagwan
 - Model: [Gemma 4](https://ai.google.dev/gemma) by Google, used through Google AI Studio under its terms.
-- Video music: [TRACK NAME] by [ARTIST] from Pixabay.
+- Video music: halloween-music-621496 by NastelBom from Pixabay.
 - "Casper" is also the name of a famous cartoon ghost. This project is not affiliated with that character.
-
-## License
 

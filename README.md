@@ -7,14 +7,16 @@ Type a command (don't press Enter), press **Alt+G**, and Casperr turns **green**
 <img width="1538" height="679" alt="three ghosts dev post edit" src="https://github.com/user-attachments/assets/6a3483e1-b165-4b6f-b2fd-220c1744f7b4" />
 
 
-
 *Built for the [Hacktoberfest Open-Source AI Challenge, Week 4: Ghost in the Machine](https://dev.to/challenges/hacktoberfest-week4-2026-10-26).*
-
 
 
 | 🟢 Green | 🟡 Yellow | 🔴 Red |
 |---|---|---|
 | Only reads things | Changes something, usually recoverable (installs, copies, `git commit`) | Destroys or is hard to undo (deletes, overwrites, `--force`, download-and-run) |
+
+# Demo
+
+https://github.com/user-attachments/assets/f2485ca0-3b72-4d7a-b558-02ad928167d7
 
 
 

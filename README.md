@@ -4,6 +4,10 @@
 
 Type a command (don't press Enter), press **Alt+G**, and Casperr turns **green**, **yellow** or **red**. Click him for a plain-English explanation plus real facts about your folder.
 
+<img width="1538" height="679" alt="three ghosts dev post edit" src="https://github.com/user-attachments/assets/6a3483e1-b165-4b6f-b2fd-220c1744f7b4" />
+
+
+
 *Built for the [Hacktoberfest Open-Source AI Challenge, Week 4: Ghost in the Machine](https://dev.to/challenges/hacktoberfest-week4-2026-10-26).*
 
 
@@ -139,5 +143,4 @@ With the AI switched on, the model is **hosted**, so the **text of the command y
 - Ghost artwork: original pixel art by Misbah Bagwan
 - Model: [Gemma 4](https://ai.google.dev/gemma) by Google, used through Google AI Studio under its terms.
 - Video music: halloween-music-621496 by NastelBom from Pixabay.
-- "Casper" is also the name of a famous cartoon ghost. This project is not affiliated with that character.
 
